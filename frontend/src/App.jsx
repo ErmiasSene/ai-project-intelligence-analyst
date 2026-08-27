@@ -30,7 +30,7 @@ export default function App() {
       </main>
 
       <footer className="footer">
-        PoC · Built with FastAPI + React + Groq · Architecture: deterministic analytics + AI reasoning layer
+        PoC · Built with FastAPI + React + Groq · Architecture: deterministic analytics + AI reasoning layer by Ermias Sene Email:ermiassene@yahoo.com
       </footer>
     </div>
   );
