@@ -1,0 +1,17 @@
+MASTER SERVICES AGREEMENT — Solar Plant Alpha
+
+1. DELIVERY TIMELINE
+   All major equipment (panels, inverters) shall be delivered no later than
+   60 days prior to the scheduled commissioning date.
+
+2. LIQUIDATED DAMAGES
+   If delivery is delayed beyond the grace period of 7 calendar days,
+   the supplier shall pay $5,000 per day of delay.
+
+3. RESOURCE ALLOCATION
+   The contractor shall maintain a minimum of 6 engineers and 12 technicians
+   on-site during the installation phase.
+
+4. CHANGE ORDERS
+   Any change order exceeding $50,000 requires written approval from the
+   project steering committee within 5 business days.
